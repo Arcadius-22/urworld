@@ -37,7 +37,7 @@ export default function RootLayout({
           href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css"
         />
       </head>
-      <body className={`${sora?.className} antialiased bg-gradient-to-b from-[#050611] to-[#04000c] text-white relative`}>
+        <body className={`h-screen ${sora?.className} antialiased bg-linear-to-b from-[#050611] to-[#04000c] text-white relative`}>
         {children}
       </body>
     </html>
